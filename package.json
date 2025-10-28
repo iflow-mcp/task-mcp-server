@@ -1,12 +1,12 @@
 {
-  "name": "Task API Server",
+  "name": "@iflow-mcp/task-mcp-server",
   "version": "1.0.0",
   "description": "Task API Server TypeScript",
   "license": "MIT",
   "author": "MCPAI.io",
   "type": "module",
   "bin": {
-    "mcp-template-ts": "dist/index.js"
+    "task-mcp-server": "dist/index.js"
   },
   "files": [
     "dist"
